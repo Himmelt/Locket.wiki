@@ -16,10 +16,10 @@ Using the wall-sign to protect your blocks!
 ## How to add/remove a block type to the lockable blocks list?
 1. Execute the command `/lock type +/- <block_id>`!(need permission `locket.admin`)
 2. Execute the command `/lock type +/- ` when held a block item.(need permission `locket.admin`)
-3. Add/remove the type id in config file, and execute command `/lock reload`
+3. Add/remove the type id in config file, and execute command `/lock reload`(need permission `locket.admin`)
 ## How to add/remove a double-block(chest e.g.) to the lockable blocks list?
 1. Execute the command `/lock type ++/-- <block_id>`!(need permission `locket.admin`)
 2. Execute the command `/lock type ++/-- ` when held a block item.(need permission `locket.admin`)
-3. Add/remove the type id in config file, and execute command `/lock reload`
+3. Add/remove the type id in config file, and execute command `/lock reload`(need permission `locket.admin`)
 
 ...
