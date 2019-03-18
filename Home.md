@@ -1,6 +1,6 @@
 ## Locket Plugin for Sponge
 
-Using the wall-sign to protect your blocks!
+Use the wall-sign to protect your blocks!
 
 ## Main Command
 1. main  `/locket `
