@@ -1,5 +1,5 @@
 ## Locket Plugin for Sponge
-### [中 文](https://github.com/Himmelt/Locket/wiki/主页)
+### [中文说明](https://github.com/Himmelt/Locket/wiki/主页)
 Use the wall-sign to protect your blocks!
 
 ## Main Command
